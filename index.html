@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Obrazy w HTML</title>
+    <style>
+        .lewy-obraz {
+            float: left;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>1. Podstawowy obraz</h2>
+        <img src="pies.jpg" alt="Pies">
+
+    <h2>2. Obraz z Internetu</h2>
+        <img src="https://www.w3schools.com/html/img_chania.jpg" alt="Widok miasta">
+
+    <h2>3. Rozmiar obrazu</h2>
+        <img src="pies.jpg" alt="Pies - atrybuty" width="300" height="200">
+        <br><br>
+        <img src="pies.jpg" alt="Pies - style" style="width: 300px; height: 200px;">
+
+    <h2>4. Obraz w podfolderze</h2>
+        <img src="img/kot.jpg" alt="Kot w oknie">
+
+            <h2>5. Klikalny obraz</h2>
+             <a href="https://zsdios.pl">
+        <img src="img/kot.jpg" alt="Przejdź do strony szkoły" width="200">
+    </a>
+
+    <h2>6. Tekst obok obrazu</h2>
+    <img src="pies.jpg" alt="Pies" class="lewy-obraz" width="150">
+        <p>
+            To jest tekst, który opływa obraz ustawiony po lewej stronie.
+        </p>
+
+        <h2>7. Alternatywny tekst</h2>
+    
+        <img src="nie_ma_takiego_pliku.jpg" alt="Nie znaleziono obrazka">
+
+    <h2>8. Różne formaty obrazów</h2>
+     <img src="img/kot.jpg" alt="Obraz JPG" width="100">
+     <img src="img/logo.png" alt="Obraz PNG" width="100">
+     <img src="img/200w.gif" alt="Obraz GIF" width="100">
+
+</body>
+</html>
